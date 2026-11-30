@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+# Dataset and large output
+solar_dataset/
+data/
+datasets/
+*.pth
+*.pt
+*.joblib
+*.pkl
+*.zip
+# OS
+.DS_Store
+Thumbs.db
