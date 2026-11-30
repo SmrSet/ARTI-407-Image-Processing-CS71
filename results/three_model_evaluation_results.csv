@@ -1,0 +1,4 @@
+Model,Macro Accuracy (Balanced),Macro Precision,Macro Recall,Macro F1-score,Overall Accuracy,Training Time (seconds)
+Random Forest,0.215302,0.536105,0.215302,0.240644,0.591,50.113113
+KNN,0.308893,0.444747,0.308893,0.339475,0.625,0.030933
+Lightweight CNN,0.579169,0.454311,0.579169,0.473157,0.596,183.873261
