@@ -29,7 +29,7 @@ The dataset is not redistributed in this repository.
 > **Scope note:** The current shared notebook evaluates the three classifiers. An independent preprocessing ablation study is not included in the supplied notebook; these results must not be inferred from the three-model comparison.
 
 ## Reproducing the experiment
-1. Open the provided project notebook in [Google Colab](https://colab.research.google.com/).
+1. Open [`notebooks/imagecode.ipynb`](notebooks/imagecode.ipynb) in [Google Colab](https://colab.research.google.com/).
 2. Set the runtime to Python 3 (GPU is optional but helpful for CNN training).
 3. Select **Runtime → Run all**.
 4. When prompted, upload the original **InfraredSolarModules dataset ZIP**, not the source-code ZIP.
@@ -47,6 +47,8 @@ The uploaded notebook is designed for Google Colab and calls `google.colab.files
 These figures are copied from the team's supplied evaluation CSV; they have not been independently reproduced by rerunning the 20,000-image training experiment here. The CNN has the highest macro F1, while KNN has the highest overall accuracy.
 
 ## Project materials
+- [Original Colab notebook](notebooks/imagecode.ipynb)
+- [Python dependencies](requirements.txt)
 - [Evaluation results CSV](results/three_model_evaluation_results.csv)
 - [Project proposal notes](docs/PROJECT_PROPOSAL.md)
 - [Presentation (Prezi)](https://prezi.com/page/ev3CkmdBuNaeCgdx24FMQ2/thermal-hotspot-detection-in-solar-panels-using-classical-image-processing-and?referral_token=HUPBl5lnB3FN)
